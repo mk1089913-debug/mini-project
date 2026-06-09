@@ -1,0 +1,368 @@
+*{
+    font-family: 'montserrat', sans-serif;
+    color: #ffffff;
+    overflow: hidden;
+    margin: 0px;
+}
+body{
+    background-color: rgb(0, 0, 0);
+}
+
+.main{
+    display: flex;
+    height: 100vh;
+}
+
+.side-bar{
+    background-color: #000;
+    width: 340px;
+    border-radius: 1rem; /*16px*/
+    margin: .5rem;
+}
+
+.main-content{
+    background-color: #121212;
+    flex: 1;
+    border-radius: 1rem; 
+    overflow: auto;
+    padding: 0 1.5rem 0 1.5rem;
+}
+
+.music-player{
+    background-color: #000;
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+    height: 88px;
+}
+
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.nav{
+    background-color: #121212;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    height: 90px;
+    padding: .5rem .7rem;
+}
+.nav-option{
+    line-height: 2.5rem;
+    opacity: .6;
+    padding: .5rem .75rem;
+}
+.nav-option:hover{
+    opacity: 1;
+}
+
+.nav-option i{
+    font-size: 1.25rem;
+}
+.nav-option a{
+    font-size: 1rem;
+    margin-left: 1rem;
+}
+
+.library{
+    background-color: #121212;
+    border-radius: 1rem;
+    height: 100%;
+    margin-top: .5rem;
+    padding: .5rem .75rem;
+}
+
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.icons{
+    display: flex;
+}
+
+.lib-options img{
+    height: 1.25rem;
+    width: 1.25rem;
+}
+
+.icons{
+    font-size: 1.5rem;
+    opacity: .6;
+    margin-right: 1rem;
+    display: flex;
+}
+
+.icons i{
+    opacity: .7;
+    margin-right: 1rem;
+}
+.icons i:hover{
+    opacity: 1;
+    margin-right: 1rem;
+}
+
+.box{
+    background-color: #232323;
+    height: 8rem;
+    border-radius: .75rem;
+    margin: .75rem 0rem .75rem 0;
+    padding: 1rem 1.25rem;
+}
+
+.box-p1{
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 5px 0 14px 0;
+}
+.box-p2{
+    font-size: .85rem;
+    opacity: .9;
+    margin: 5px 0 14px 0;
+}
+.badge{
+    background-color: #fff;
+    color: #000;
+    border: none;
+    border-radius: 100px;
+    padding: .25rem 1rem;
+    font-weight: 700;
+    margin-top: .5rem;
+    height: 2rem;
+    width: fit-content;
+    margin: 5px 0 14px 0;
+}
+.badge:hover{
+    background-color: #aaa;
+    font-size: .8rem;
+    transition-duration: .4s;
+    color: #354061;
+    box-shadow: 1px 1px 4px rgb(244, 242, 242);
+}
+.dark-badge{
+    background-color: #000;
+    color: #fff;
+    opacity: .7;
+}
+
+.sticky-nav{
+    position: sticky;
+    height: 1.5rem;
+    top: 0px;
+    background-color: #121212;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0 1rem;
+    z-index: 10;
+}
+
+.sticky-nav-option img{
+    margin-left: .75rem;
+}
+.nav-item{
+    margin: 1rem;
+}
+.sticky-nav-option{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sticky-nav-option button{
+    align-items: center;
+}
+
+@media (max-width: 1000px){
+    .hide{
+        display: none;
+    }
+}
+
+.card{
+    background-color: #232323;
+    width: 150px;
+    border-radius: .5rem;
+    padding: 1rem;
+    margin: 1rem;
+    margin-top: 1rem;
+}
+.card img{
+    height: 120px;
+    width: 100%;
+}
+.card:hover{
+    width: 151px;
+    box-shadow: 0px 0px 8px #444444;
+    transition-duration: .4s;
+}
+.cards-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.card-img{
+    width: 100%;
+    border-radius: .5rem;
+}
+.title{
+    font-weight: 600;
+}
+.info{
+    opacity: .7;
+    font-size: .7rem;
+}
+
+.footer{
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.line{
+    width: 90%;
+    height: 70%;
+    border-top: 2px solid #fff;
+    opacity: .4;
+}
+
+.music-player{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.album{
+    width: 25%;
+    /* background-color: pink; */
+}
+
+.player{
+    width: 50%;
+    /* background-color: orange; */
+}
+
+.controls{
+    width: 25%;
+    /* background-color: yellow; */
+}
+.player-controls{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.player-controls-icon{
+    height: 1rem;
+    margin-right: 1.75rem;
+    opacity: .7;
+}
+.player-controls-icon:hover{
+    opacity: 1;
+}
+
+.playback-bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-right: 2.4rem; */
+}
+
+.progress-bar{
+    width: 70%;
+    appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.progress-bar::-webkit-slider-runnable-track{
+    background-color: #ddd;
+    border-radius: 100px;
+    height: .2rem;
+}
+.progress-bar::-webkit-slider-thumb{
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    background-color: #1bd760;
+    border: 50%;
+    border-radius: 50%;
+    margin-top: -6px;
+    opacity: 1;
+}
+
+.album{
+    display: flex;
+    align-items: center;
+}
+.album p{
+    margin: 10px;
+    font-weight: 500;
+}
+.album img{
+    height: 90%;
+    width: 30%;
+}
+
+.controls{
+    display: flex;
+    justify-content: center;
+}
+.controld-iconsaa{
+    height: 2.2rem;
+    width: 2.5rem;
+    margin-top: .2rem .6rem 0 0;
+    font-weight: 500;
+    opacity: .6;
+}
+.controld-iconsaa:hover{
+    opacity: 1;
+}
+.controld-iconsbb{
+    height: 1.5rem;
+    width: 1.7rem;
+    margin: .4rem .6rem 0 0;
+    font-weight: 500;
+    opacity: .6;
+}
+.controld-iconsbb:hover{
+    opacity: 1;
+}
+#id{
+    margin-right: 1rem;
+}
+
+.controls i{
+    margin: .6rem 0 0 0;
+    opacity: .6;
+}
+.controls i:hover{
+    opacity: 1;
+}
+
+.progress-bar2{
+    appearance: none;
+    background-color: transparent; 
+    cursor: pointer;
+    margin: .2rem .6rem 0 0;
+}
+.progress-bar2::-webkit-slider-runnable-track{
+    background-color: #ddd;
+    border-radius: 100px;
+    height: .2rem;
+}
+.progress-bar2::-webkit-slider-thumb{
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    background-color: #1bd760;
+    border: 50%;
+    border-radius: 50%;
+    margin-top: -6px;
+    opacity: 0;
+}
+.progress-bar2::-webkit-slider-thumb:hover{
+    opacity: 1;
+}
